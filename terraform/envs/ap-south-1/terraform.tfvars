@@ -1,0 +1,1 @@
+talos_ami_id = "ami-0eda164bbb9066261"

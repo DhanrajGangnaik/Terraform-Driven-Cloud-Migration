@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Talos / Kubernetes secrets
+talos/talosconfig
+talos/kubeconfig
+
+# OS / misc
+.DS_Store
